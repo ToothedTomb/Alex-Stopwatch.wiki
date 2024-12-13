@@ -30,7 +30,7 @@ Step eight: You can press the "Reset" button to reset the timer.
 
 ![Screenshot From 2024-12-13 16-31-00](https://github.com/user-attachments/assets/d777b8b9-a19c-48c8-87d6-9b173c482cc0)
 
-Step nine: You can press "Start" and then follow the step we have covered or you can press the X button to close the application.
+Step nine: You can press "Start" and then follow the steps we have covered or you can press the X button to close the application.
 
 There are only nine steps to using this application and this may get updated in the future. 
 
